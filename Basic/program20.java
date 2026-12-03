@@ -1,0 +1,15 @@
+package com.tka;
+
+public class program20 {
+	public static void main(String[] args) {
+		int base = 2;
+		int power = 5;
+		int result = 1;
+
+		for (int i = 1; i <= power; i++) {
+			result = result * base;
+		}
+
+		System.out.println("Answer = " + result);
+	}
+}
